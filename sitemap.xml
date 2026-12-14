@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Add a line for each new case study. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://apsana-r-portfolio.vercel.app/</loc></url>
+  <url><loc>https://apsana-r-portfolio.vercel.app/work.html</loc></url>
+  <url><loc>https://apsana-r-portfolio.vercel.app/case-study.html?p=tracto</loc></url>
+  <url><loc>https://apsana-r-portfolio.vercel.app/case-study.html?p=parent-teacher-app</loc></url>
+  <url><loc>https://apsana-r-portfolio.vercel.app/case-study.html?p=careplus</loc></url>
+  <url><loc>https://apsana-r-portfolio.vercel.app/about.html</loc></url>
+  <url><loc>https://apsana-r-portfolio.vercel.app/blog.html</loc></url>
+  <url><loc>https://apsana-r-portfolio.vercel.app/resume.html</loc></url>
+  <url><loc>https://apsana-r-portfolio.vercel.app/contact.html</loc></url>
+</urlset>

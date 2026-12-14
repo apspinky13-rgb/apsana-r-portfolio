@@ -1,0 +1,7 @@
+serve.ps1
+README.md
+.claude
+.env*
+.gitignore
+CLAUDE.md
+publish.cmd

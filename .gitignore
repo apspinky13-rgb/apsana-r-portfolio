@@ -1,0 +1,12 @@
+# Private / local only — never upload
+.env*
+.vercel/
+.claude/
+CLAUDE.md
+
+# Tooling and OS junk
+node_modules/
+*.log
+Thumbs.db
+Desktop.ini
+.DS_Store
