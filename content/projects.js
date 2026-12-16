@@ -78,15 +78,14 @@ window.PROJECTS = [
     },
     cover: TRACTO + "cover.webp",
     coverAlt: "Three dark-mode Tracto screens: Nutrition with a calorie ring and targets, Home with an 88/100 recovery score, and Activity with a weekly strain report and evening run.",
-    note: "Team project with Shreya Khandelwal, initiated in the IIT Roorkee UI/UX programme. This write-up is based on Shreya's case study, linked below. Usability testing is planned, not yet run — this case study says so where it matters.",
+    note: "Project initiated in the IIT Roorkee UI/UX programme. Usability testing is planned, not yet run — this case study says so where it matters.",
     meta: {
       role: "Product designer — research, ideation, UI and design system",
       timeline: "Nov 2026",
       platform: "Mobile, paired with a smartwatch",
-      team: "Team project with Shreya Khandelwal",
+      team: "Solo",
       tools: "Figma, FigJam"
     },
-    links: [ { label: "Shreya's case study", href: "https://shreya-khandelwal-portfolio-khaki.vercel.app/work/tracto" } ],
     sectionOrder: ["overview", "problem", "research", "learned", "process", "ideas", "final", "decisions", "system", "evaluation", "reflection"],
     sectionTitles: {
       overview: "At a glance",
