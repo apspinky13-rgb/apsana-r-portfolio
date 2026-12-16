@@ -46,8 +46,7 @@ const CP = "assets/projects/careplus/";
 
 window.PROJECTS = [
   /* ------------------------------------------------------------------------
-     TRACTO — content mirrors the Tracto case study at
-     https://shreya-khandelwal-portfolio-khaki.vercel.app/work/tracto
+     TRACTO — team project, every step done together, so the copy says "we".
      ------------------------------------------------------------------------ */
   {
     id: "tracto",
@@ -64,7 +63,7 @@ window.PROJECTS = [
     thumbnail: TRACTO + "cover.webp",
     thumbnailPosition: "50% 100%",   // trim the empty top of the cover, not the screens
     thumbnailAlt: "Three dark-mode Tracto screens: Nutrition, Home with an 88/100 recovery score, and Activity.",
-    context: "IIT Roorkee · UI/UX programme project",
+    context: "IIT Roorkee · UI/UX programme team project",
     highlights: [
       { value: "4", label: "in-depth interviews" },
       { value: "8 → 3", label: "concepts sketched, three made it into the final design" }
@@ -74,16 +73,17 @@ window.PROJECTS = [
       problem: "People track their health every day but don't know what the numbers mean for them.",
       user: "Working professionals aged 25–34 who use a phone and a wearable.",
       solution: "Home, Nutrition and Activity screens that pair every key number with a recommendation.",
+      solutionLabel: "Our solution",
       outcome: "Test-ready design. Next: moderated testing with 8 participants."
     },
     cover: TRACTO + "cover.webp",
     coverAlt: "Three dark-mode Tracto screens: Nutrition with a calorie ring and targets, Home with an 88/100 recovery score, and Activity with a weekly strain report and evening run.",
-    note: "Project initiated in the IIT Roorkee UI/UX programme. Usability testing is planned, not yet run — this case study says so where it matters.",
+    note: "Team project: we worked on every step together. Initiated in the IIT Roorkee UI/UX programme. Usability testing is planned, not yet run — this case study says so where it matters.",
     meta: {
       role: "Product designer — research, ideation, UI and design system",
       timeline: "Nov 2026",
       platform: "Mobile, paired with a smartwatch",
-      team: "Solo",
+      team: "Team project",
       tools: "Figma, FigJam"
     },
     sectionOrder: ["overview", "problem", "research", "learned", "process", "ideas", "final", "decisions", "system", "evaluation", "reflection"],
@@ -91,7 +91,7 @@ window.PROJECTS = [
       overview: "At a glance",
       problem: "The problem",
       research: "Research",
-      learned: "What I learned",
+      learned: "What we learned",
       process: "Process",
       ideas: "Exploring ideas",
       final: "From wireframe to final design",
@@ -104,16 +104,16 @@ window.PROJECTS = [
       overview: [
         { type: "cards", items: [
           { kicker: "The problem", text: "People who track their health daily collect plenty of numbers but don't know what to do with them. Manual logging is tedious, devices don't sync, and missing one day often means giving up." },
-          { kicker: "What I did", text: "Interviewed 4 people, ran a survey and a literature review, sketched 8 concepts, and designed three core screens plus a small design system. I then reviewed the design against my research and wrote a usability test plan." },
+          { kicker: "What we did", text: "Interviewed 4 people, ran a survey and a literature review, sketched 8 concepts, and designed three core screens plus a small design system. We then reviewed the design against our research and wrote a usability test plan." },
           { kicker: "What came of it", text: "A high-fidelity design for Home, Nutrition and Activity that pairs every key number with a recommendation. The next step is moderated testing with 8 participants." }
         ] }
       ],
       problem: [
-        { type: "p", text: "Fitness apps and smartwatches are very good at collecting data. Steps, heart rate, sleep, calories — it's all there. But when I asked people what they do with those numbers, most had no answer." },
-        { type: "p", text: "I focused on working professionals aged 25–34 who track something every day, using both a phone and a wearable. They're motivated, but short on time, and they have little patience for friction." }
+        { type: "p", text: "Fitness apps and smartwatches are very good at collecting data. Steps, heart rate, sleep, calories — it's all there. But when we asked people what they do with those numbers, most had no answer." },
+        { type: "p", text: "We focused on working professionals aged 25–34 who track something every day, using both a phone and a wearable. They're motivated, but short on time, and they have little patience for friction." }
       ],
       research: [
-        { type: "p", text: "I combined four sources: one-on-one interviews, a short survey, published research on why people stop self-tracking, and a review of the apps my participants already used." },
+        { type: "p", text: "We combined four sources: one-on-one interviews, a short survey, published research on why people stop self-tracking, and a review of the apps our participants already used." },
         { type: "stats", items: [
           { value: "4", label: "in-depth interviews" },
           { value: "5", label: "recurring pain points" },
@@ -142,12 +142,12 @@ window.PROJECTS = [
         { type: "p", text: "The survey added what people track most — steps, workout progress, sleep and heart rate — and what they want: all their metrics in one place, progress over time, easy-to-understand reports, gentle reminders, and a health assistant." }
       ],
       process: [
-        { type: "p", text: "I worked in short, agile loops rather than a single linear pass. Design is iterative and needs regular testing, and this project was small enough to move from sketch to screen and back several times a week." }
+        { type: "p", text: "We worked in short, agile loops rather than a single linear pass. Design is iterative and needs regular testing, and this project was small enough to move from sketch to screen and back several times a week." }
       ],
       ideas: [
-        { type: "p", text: "I sketched eight different ways a home screen could work, each one a different answer to “what should someone see first?”" },
+        { type: "p", text: "We sketched eight different ways a home screen could work, each one a different answer to “what should someone see first?”" },
         { type: "image", size: "medium", src: TRACTO + "crazy-8s.webp", alt: "Eight wireframe sketches: big ring with nothing else, morning check-in, one-day timeline, coach chat, swipe card stack, week-first calendar, build-your-own widgets, and today's one thing.", caption: "Crazy 8s. Three of these made it into the final design: the big ring, the one-day timeline and the week-first calendar." },
-        { type: "p", text: "Rather than pick one, I gave each main screen the concept that best matched its job:" },
+        { type: "p", text: "Rather than pick one, we gave each main screen the concept that best matched its job:" },
         { type: "cards", items: [
           { kicker: "Home", title: "Big ring, nothing else", text: "One score answers “how am I today?” Everything else is a scroll away." },
           { kicker: "Nutrition", title: "One-day timeline", text: "Meals and water on one timeline, so a missed log is a gap — not a failed day." },
@@ -156,7 +156,7 @@ window.PROJECTS = [
         ] }
       ],
       final: [
-        { type: "p", text: "I built every screen in greyscale first to get the hierarchy right, then added colour only where it carries meaning." },
+        { type: "p", text: "We built every screen in greyscale first to get the hierarchy right, then added colour only where it carries meaning." },
         { type: "gallery", size: "screens", items: [
           { src: TRACTO + "lofi-home.webp", alt: "Low-fidelity Home wireframe with a large ring, two small metrics, three quick actions and summary tiles.", caption: "Lo-fi" },
           { src: TRACTO + "hifi-home.webp", alt: "Final Home screen: recovery score 88/100, sleep and resting heart rate, quick actions, a daily summary and a recommended training window.", caption: "Hi-fi · Home" }
@@ -182,7 +182,7 @@ window.PROJECTS = [
         ] }
       ],
       system: [
-        { type: "p", text: "I set up the foundations before the screens, so the three screens would stay consistent and new ones would be quick to add." },
+        { type: "p", text: "We set up the foundations before the screens, so the three screens would stay consistent and new ones would be quick to add." },
         { type: "swatches", items: [
           { name: "Background", hex: "#0E141A" },
           { name: "Surface", hex: "#1A2026" },
@@ -193,13 +193,13 @@ window.PROJECTS = [
           "Type scale: a 1.25 ratio (major third), from 8 px up to 61 px.",
           "Spacing: a doubling scale — 2, 4, 8, 16, 32, 64 px.",
           "Components: metric, progress, macro card, meal card, meal thumbnail, hydration, quick log, section heading, navigation, nav item, button, badge, icon and avatar.",
-          "Accessibility: I wrote guidelines for contrast, touch targets and text size alongside the system."
+          "Accessibility: we wrote guidelines for contrast, touch targets and text size alongside the system."
         ] },
-        { type: "p", text: "My first palette explored warmer colours — orange, magenta and brown. The final design settled on a dark base with a single accent." }
+        { type: "p", text: "Our first palette explored warmer colours — orange, magenta and brown. The final design settled on a dark base with a single accent." }
       ],
       evaluation: [
-        { type: "p", text: "I haven't tested Tracto with users yet, and I don't want to dress up assumptions as findings. Here's what I've done instead." },
-        { type: "p", text: "<strong>A review against my research.</strong> I checked the mockups against every pain point I found. The strengths: a single view of fitness, nutrition and recovery; clear hierarchy; and recovery advice with a specific “unlock time”. The gaps: some screens still show raw numbers without interpretation, and the design doesn't yet show what happens when the watch fails to sync." },
+        { type: "p", text: "We haven't tested Tracto with users yet, and we don't want to dress up assumptions as findings. Here's what we've done instead." },
+        { type: "p", text: "<strong>A review against our research.</strong> We checked the mockups against every pain point we found. The strengths: a single view of fitness, nutrition and recovery; clear hierarchy; and recovery advice with a specific “unlock time”. The gaps: some screens still show raw numbers without interpretation, and the design doesn't yet show what happens when the watch fails to sync." },
         { type: "p", text: "<strong>A usability test plan, ready to run:</strong>" },
         { type: "list", items: [
           "Moderated, task-based sessions with 8 participants across ages, fitness experience and wearable use, thinking aloud.",

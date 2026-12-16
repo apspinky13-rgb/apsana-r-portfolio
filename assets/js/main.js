@@ -127,7 +127,7 @@
           <dl>
             <div><dt>Problem</dt><dd>${esc(st.problem)}</dd></div>
             <div><dt>User</dt><dd>${esc(st.user)}</dd></div>
-            <div><dt>My solution</dt><dd>${esc(st.solution)}</dd></div>
+            <div><dt>${esc(st.solutionLabel || "My solution")}</dt><dd>${esc(st.solution)}</dd></div>
             <div><dt>Outcome</dt><dd>${esc(st.outcome)}</dd></div>
           </dl>
           <a class="story-link" href="${url}">Read the case study <span aria-hidden="true">→</span></a>
