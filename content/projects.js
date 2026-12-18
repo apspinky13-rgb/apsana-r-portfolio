@@ -557,6 +557,7 @@ window.PROJECTS = [
           "Some doctors don't accept reports from other hospitals or labs, so patients repeat tests, and a far-away lab can mean another hospital visit.",
           "Healthcare is more than the visit: people mentioned forgetting medicines, needing reminders, finding nearby labs and medical stores, and insurance paperwork."
         ] },
+        { type: "p", text: "19 of the 20 people who took the survey answered the questions below, so the percentages are out of 19." },
         { type: "bars", question: "When you need a doctor, how do you usually find one?", items: [
           { label: "Family/friends recommendation", value: 47.4 },
           { label: "Nearby clinic/hospital", value: 26.3 },
@@ -710,7 +711,8 @@ window.PROJECTS = [
       changes: [
         { type: "cards", items: [
           { kicker: "Change 01", title: "Show that AI search exists", text: "I replaced the passive placeholder with example symptom chips, like “Migraine since morning”, so people see straight away that they can type in plain language instead of browsing categories." },
-          { kicker: "Change 02", title: "Prescription only after the visit", text: "I moved “download prescription” out of the booking flow and into the summary after the consultation, so nothing before booking is confusing." }
+          { kicker: "Change 02", title: "Prescription only after the visit", text: "I moved “download prescription” out of the booking flow and into the summary after the consultation, so nothing before booking is confusing." },
+          { kicker: "Change 03 · Planned", title: "Make Emergency easy to find", text: "Testers looked at the categories first and missed the Emergency button in the bottom bar. I haven't made this change yet. Next I'll make Emergency stand out on Home and test it again, to check that people can find it fast when it matters." }
         ] }
       ],
       reflection: [
