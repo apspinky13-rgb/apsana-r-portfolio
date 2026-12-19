@@ -462,7 +462,7 @@
       case "callout": return `<div class="cs-callout">${b.title ? `<span class="kicker">${esc(b.title)}</span>` : ""}<p>${b.text}</p></div>`;
       case "bars": {
         const max = Math.max(...b.items.map((x) => x.value));
-        return `<figure class="cs-bars" style="margin:0"><h4>${esc(b.question)}</h4>
+        return `<figure class="cs-bars"><h4>${esc(b.question)}</h4>
           ${b.items.map((x) => `<div class="bar-row${x.value === max && max > 0 ? " top" : ""}"><span>${esc(x.label)}</span><span class="bar-track" aria-hidden="true"><span class="bar-fill" data-w="${x.value}"></span></span><span class="val">${x.value}%</span></div>`).join("")}
           ${b.note ? `<p class="note">${esc(b.note)}</p>` : ""}</figure>`;
       }

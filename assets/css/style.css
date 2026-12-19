@@ -605,7 +605,7 @@ a.contact-row:hover { transform: translateY(-3px); }
 .cs-callout .kicker { font-size: .76rem; font-weight: 700; color: #FFC7A8; }
 .cs-callout p { color: #F1ECFF !important; font-family: var(--head); font-weight: 500; font-size: 1.2rem; line-height: 1.45; margin-top: 8px !important; max-width: 62ch; }
 
-.cs-bars { background: var(--card-2); border: 1px solid #fff; border-radius: 18px; padding: 22px; box-shadow: var(--shadow); }
+.cs-bars { margin: 0; background: var(--card-2); border: 1px solid #fff; border-radius: 18px; padding: 22px; box-shadow: var(--shadow); }
 .cs-bars h4 { font-size: 1rem; margin: 0 0 14px; line-height: 1.4; }
 .bar-row { display: grid; grid-template-columns: minmax(140px, 1.1fr) 2fr 56px; gap: 14px; align-items: center; padding: 6px 0; font-size: .92rem; color: var(--ink-2); }
 .bar-track { display: block; height: 8px; background: var(--bg-2); border-radius: 99px; overflow: hidden; }
