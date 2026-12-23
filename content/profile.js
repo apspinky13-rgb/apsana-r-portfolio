@@ -20,19 +20,18 @@ window.SITE = {
   photoAlt: "Portrait of Apsana R, UI/UX designer",
 
   summary:
-    "Aspiring UI/UX Designer transitioning from a recruitment background, with strong skills in communication, stakeholder management, problem-solving and collaboration. Proficient in user research, wireframing, prototyping and interaction design, focused on creating intuitive, user-centred digital experiences.",
+    "Aspiring UI/UX Designer transitioning from a recruitment background, currently completing an Executive PG Program in UI/UX Design at IIT Roorkee. Designed 3 end-to-end mobile case studies in EdTech, healthcare and fitness, from interviews, surveys and usability testing to flows, prototypes and design systems. 3+ years as a recruiter built strong stakeholder management, interviewing and communication skills that now drive research-led, user-centred design.",
 
   designSkills: [
-    "User research", "Interviews & surveys", "Affinity mapping", "Personas",
-    "Competitive analysis", "Information architecture", "User flows",
-    "Wireframing", "Interaction design", "Prototyping", "Usability testing",
-    "Visual design", "Data visualisation", "Generative AI (Gen AI)", "Agentic AI"
+    "User interviews", "Surveys", "Competitive analysis", "Usability testing",
+    "User flows", "Information architecture", "Wireframing", "Prototyping",
+    "Visual & interaction design", "Design systems", "Data visualisation",
+    "Multilingual & accessible design"
   ],
-  tools: ["Figma", "FigJam", "Figma Make", "Framer", "Claude", "Canva", "AI-assisted design tools"],
-  code: ["HTML (basic)", "CSS (basic)"],
+  tools: ["Figma", "FigJam", "Figma Make", "Framer", "Canva", "Claude", "AI-assisted design tools", "Google Sheets", "GitHub"],
+  code: ["HTML & CSS (basic)"],
   softSkills: [
-    "Team collaboration", "Problem-solving", "Critical thinking", "Presentation",
-    "Time management", "Adaptability", "Continuous learning", "Decision making"
+    "Stakeholder management", "Collaboration", "Problem solving", "Critical thinking", "Presentation"
   ],
 
   experience: [
@@ -42,18 +41,16 @@ window.SITE = {
       type: "Full-time · Remote, Bangalore",
       period: "May 2024 – Feb 2025",
       points: [
-        "Managed end-to-end recruitment across 15+ client mandates.",
-        "Addressed both IT and non-IT requirements, successfully achieving targets."
+        "Managed end-to-end recruitment across 15+ client mandates for IT and non-IT roles, consistently meeting hiring targets."
       ]
     },
     {
-      company: "GKHR Consulting Pvt Ltd",
+      company: "GKHR Consulting Pvt. Ltd.",
       role: "Senior Career Consultant",
       type: "Full-time · Remote, Bangalore",
       period: "Feb 2022 – Oct 2023",
       points: [
-        "Managed full-cycle recruitment across multiple IT and non-IT client accounts.",
-        "Led client interactions, requirement discussions, hiring reports and candidate engagement, and increased the billing rate by 10% every month."
+        "Led full-cycle IT and non-IT hiring and client discussions, turning needs into clear briefs; grew billing 10% monthly."
       ]
     },
     {
@@ -62,8 +59,7 @@ window.SITE = {
       type: "Full-time · Remote, Bangalore",
       period: "Jun 2021 – Nov 2021",
       points: [
-        "Supported end-to-end recruitment across multiple IT client accounts.",
-        "Handled candidate sourcing, job description analysis, interview coordination and offer closures, achieving a 100% billing target."
+        "Handled sourcing, job description analysis, interview coordination and offer closures for IT roles (Java, React, Node.js, Data Science), achieving a 100% billing target."
       ]
     }
   ],
@@ -72,7 +68,7 @@ window.SITE = {
     {
       school: "IIT Roorkee",
       course: "Executive Postgraduate Program in UI/UX Design with Generative AI and Agentic AI",
-      period: "2026",
+      period: "May 2026 – Present",
       place: "Bangalore"
     },
     {
@@ -84,9 +80,9 @@ window.SITE = {
   ],
 
   certifications: [
-    "Certified UI UX Designer with Gen AI & Agentic AI",
-    "Workshop — Figma (2026)",
-    "Certified Professional Recruiter — GKHR (2022)"
+    "UI/UX Design with Gen AI & Agentic AI",
+    "Figma Workshop (2026)",
+    "Professional Recruiter, GKHR (2022)"
   ],
 
   awards: [
